@@ -6,10 +6,10 @@
 - **Languages:** Python, C/C++, Java, JavaScript, SQL
 - **Backend & Databases:** FastAPI, SQLite, Supabase
 - **Systems & Tools:** Linux, Git, SSH, Win32 API
-- **Data & ML:** NumPy, pandas, scikit-learn
+- **ML & Data:** JAX (Equinox, Optax), NumPy, pandas, scikit-learn
 
 ### 💻 Top Projects
-- **PromptXBench** — Building a database-backed platform for managing and evaluating LLM prompts across different models, versions, and test cases, with performance tracking and comparative analysis.
+- **PromptXBench** — A database-backed platform for managing and evaluating LLM prompts across different models, versions, and test cases, with performance tracking and comparative analysis.
 - **File Tamper Detector** — A Java desktop application that monitors file integrity using SHA-256, MVC architecture, and JUnit testing.
 - **ParkShare** — A peer-to-peer parking marketplace built at UBC BizTech KickStart, featuring reservation and availability management with FastAPI and Supabase.
 - **XiaoWen** — A C++ Windows utility featuring system-level controls, multithreading, and automation using Win32 APIs.
